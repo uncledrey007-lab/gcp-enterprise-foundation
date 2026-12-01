@@ -1,5 +1,5 @@
 # The Enterprise GCP Blueprint: Zero to Production
-
+![Terraform CI Checks](https://github.com)
 A reference architecture and Terraform Infrastructure-as-Code (IaC) blueprint demonstrating how to build a secure, multi-cluster Google Cloud Landing Zone using **Terraform**, **Shared VPC**, **GKE Fleets**, and **GitOps Policy Controller**.
 
 > Built as a hands-on architectural case study while preparing for the **Google Cloud Professional Cloud Architect (PCA)** certification.
