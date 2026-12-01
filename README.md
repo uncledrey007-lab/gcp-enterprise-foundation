@@ -1,5 +1,6 @@
 # The Enterprise GCP Blueprint: Zero to Production
-![Terraform CI Checks](https://github.com)
+
+[![Terraform CI Checks](https://github.com/uncledrey007-lab/gcp-enterprise-foundation/actions/workflows/terraform-check.yml/badge.svg)](https://github.com/uncledrey007-lab/gcp-enterprise-foundation/actions/workflows/terraform-check.yml)
 
 A reference architecture and Terraform Infrastructure-as-Code (IaC) blueprint demonstrating how to build a secure, multi-cluster Google Cloud Landing Zone using **Terraform**, **Shared VPC**, **GKE Fleets**, and **GitOps Policy Controller**.
 
